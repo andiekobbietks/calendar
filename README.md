@@ -12,6 +12,17 @@
 
 calendar
 
+## CleanBite fork note
+
+This fork is kept by `andiekobbietks` as a reference copy for a CleanBite prototype planning workflow.
+
+Planned role in that work:
+- Review and, where needed, adapt open Odoo Community booking modules (for example `resource_booking`) for a small demo workflow.
+- Keep any CleanBite-specific code in a separate private addons repository, not in this upstream OCA fork.
+- Use synthetic data only in demos. No live patient data.
+
+Upstream source and licence remain OCA's. See module manifests for each module licence.
+
 <!-- /!\ do not modify below this line -->
 
 <!-- prettier-ignore-start -->
