@@ -16,12 +16,15 @@ calendar
 
 This fork is kept by `andiekobbietks` as a reference copy for a CleanBite prototype planning workflow.
 
-Planned role in that work:
-- Review and, where needed, adapt open Odoo Community booking modules (for example `resource_booking`) for a small demo workflow.
-- Keep any CleanBite-specific code in a separate private addons repository, not in this upstream OCA fork.
-- Use synthetic data only in demos. No live patient data.
+Planned role in this orchestration:
+- This repo provides open Odoo Community addons that Odoo can install.
+- Main module named for the demo: `resource_booking` (booking and resource scheduling).
+- Other module in this repo: `calendar_public_holiday` (public holiday calendar support).
+- In the CleanBite demo, Odoo core modules (`contacts`, `crm`, `calendar`, `website`, `survey`/form, `mail`/Discuss) handle people, leads, forms, calendar and messages. `resource_booking` adds booking/resource logic.
+- Any CleanBite-specific changes stay in the separate private repo `andiekobbietks/cleanbite-odoo-addons`, not in this upstream OCA fork.
+- Synthetic data only in demos. No live patient data.
 
-Upstream source and licence remain OCA's. See module manifests for each module licence.
+Upstream source and licence remain OCA's. See each module `__manifest__.py` for licence details.
 
 <!-- /!\ do not modify below this line -->
 
